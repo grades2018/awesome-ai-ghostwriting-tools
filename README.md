@@ -61,6 +61,7 @@ Matching the client's voice and keeping prose clean across the manuscript.
 - [Grammarly](https://www.grammarly.com/) - Grammar, tone, and clarity suggestions with custom style guides.
 - [Hemingway Editor](https://hemingwayapp.com/) - Readability checker that flags dense sentences and passive voice.
 - [Writer](https://writer.com/) - Enterprise AI writing platform with enforceable style guides and terminology.
+- [fiction-slop-lint](https://github.com/grades2018/fiction-slop-lint) - Free, offline linter (by this list's curator) that flags stock phrases, cliche beats, and repetition in fiction drafts before client delivery, plus a [browser version](https://grades2018.github.io/fiction-slop-lint/). Not an AI detector.
 
 ## Manuscript Rewrite and Revision
 
@@ -96,6 +97,7 @@ Delivering the manuscript in the format the client, editor, or printer expects.
 - [Reedsy Studio](https://reedsy.com/studio) - Free writing and formatting studio with EPUB and print-ready PDF export.
 - [Pandoc](https://pandoc.org/) - Open-source document converter between Markdown, Word, EPUB, and PDF.
 - [Calibre](https://calibre-ebook.com/) - Open-source ebook manager and converter for checking EPUB files.
+- [Book Page Count Estimator](https://grades2018.github.io/book-page-count-estimator/) - Free browser tool (by this list's curator) that turns a word count into a print page count, KDP spine width, and full cover size for quoting clients.
 
 ## Covers and Titles
 
@@ -148,4 +150,6 @@ General-purpose models ghostwriters use for summaries of interview transcripts, 
 ## Contributing
 
 PRs welcome, see [CONTRIBUTING.md](CONTRIBUTING.md). Keep entries relevant to professional ghostwriting of books, with official links and one-line blurbs.
+
+If this list is useful to you, a star helps other writers find it.
 
