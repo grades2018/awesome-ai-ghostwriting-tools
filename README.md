@@ -60,6 +60,7 @@ Matching the client's voice and keeping prose clean across the manuscript.
 - ⭐ [ProWritingAid](https://prowritingaid.com/) - Style and manuscript reports for repetition, pacing, and consistency.
 - [Grammarly](https://www.grammarly.com/) - Grammar, tone, and clarity suggestions with custom style guides.
 - [Hemingway Editor](https://hemingwayapp.com/) - Readability checker that flags dense sentences and passive voice.
+- [Revise AI](https://www.revise.net/) - AI line editor that shows grammar, clarity, and style suggestions as tracked changes you accept or reject, so the draft keeps the writer's voice.
 - [Writer](https://writer.com/) - Enterprise AI writing platform with enforceable style guides and terminology.
 - [fiction-slop-lint](https://github.com/grades2018/fiction-slop-lint) - Free, offline linter (by this list's curator) that flags stock phrases, cliche beats, and repetition in fiction drafts before client delivery, plus a [browser version](https://grades2018.github.io/fiction-slop-lint/). Not an AI detector.
 
