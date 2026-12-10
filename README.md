@@ -42,6 +42,7 @@ Recording and transcribing client sessions so their stories and phrasing survive
 - [Happy Scribe](https://www.happyscribe.com/) - Transcription in many languages, handy for non-English clients.
 - [Whisper](https://github.com/openai/whisper) - Open-source speech recognition model for transcribing interviews locally.
 - [MacWhisper](https://goodsnooze.gumroad.com/l/macwhisper) - Mac app that runs Whisper on-device for private client recordings.
+- [Transcribe Video: To The Text](https://video2text.ttt.so) - iPhone app that transcribes recorded client interviews and video files, splits the text by speaker with segment times, and exports TXT or DOCX.
 
 ## Outlining and Book Structure
 
