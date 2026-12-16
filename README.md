@@ -69,7 +69,7 @@ Matching the client's voice and keeping prose clean across the manuscript.
 
 Reworking a full draft after client feedback, or rescuing a draft the client wrote themselves.
 
-- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/) - Manuscript Rewrite that polishes or restructures a full draft while keeping the author's voice.
+- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/#manuscript-rewrite) - Manuscript Rewrite that polishes or restructures a full draft while keeping the author's voice.
 - [AutoCrit](https://www.autocrit.com/) - Manuscript critique with genre-aware analysis of pacing and dialogue.
 - [Marlowe (Authors.ai)](https://www.marlowe.ai/) - Analytical AI manuscript feedback on structure, pacing, and character.
 
@@ -77,8 +77,8 @@ Reworking a full draft after client feedback, or rescuing a draft the client wro
 
 Keeping names, facts, and arcs straight when a client signs on for a series.
 
-- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/) - Series story bible that carries characters, arcs, and open threads into the next volume.
-- [NovelCrafter](https://www.novelcrafter.com/) - Codex shared across books so details and character progressions stay in sync.
+- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/#landingSeriesTitle) - Series story bible that carries characters, arcs, and open threads into the next volume.
+- [NovelCrafter](https://www.novelcrafter.com/features) - Codex shared across books so details and character progressions stay in sync.
 - [Dabble](https://www.dabblewriter.com/) - Cloud writing app with plot grids, story notes, and goals.
 
 ## Originality and AI Detection Checks
@@ -93,7 +93,7 @@ Many clients and publishers ask for an originality report before delivery.
 
 Delivering the manuscript in the format the client, editor, or printer expects.
 
-- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/) - Export of the finished book to Word, EPUB, and Markdown.
+- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/#your-author-workspace) - Export of the finished book to Word, EPUB, and Markdown.
 - [Atticus](https://www.atticus.io/) - Cross-platform book formatter for ebook and print interiors.
 - [Vellum](https://vellum.pub/) - Mac book formatting software with polished interior styles.
 - [Reedsy Studio](https://reedsy.com/studio) - Free writing and formatting studio with EPUB and print-ready PDF export.
@@ -105,7 +105,7 @@ Delivering the manuscript in the format the client, editor, or printer expects.
 
 Title options and cover concepts to show the client early.
 
-- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/) - Cover and title generation matched to the manuscript.
+- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/#landingCoverLanesTitle) - Cover and title generation matched to the manuscript.
 - [BookBrush](https://www.bookbrush.com/) - Author graphics studio for covers, 3D mockups, and promo images.
 - [Canva](https://www.canva.com/) - Design tool with templates for covers, one-sheets, and pitch decks.
 
