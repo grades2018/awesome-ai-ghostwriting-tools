@@ -49,6 +49,7 @@ Recording and transcribing client sessions so their stories and phrasing survive
 Turning hours of interviews into a chapter plan the client can approve.
 
 - [Plottr](https://plottr.com/) - Visual outlining and timeline tool with story structure templates.
+- [Quarry](https://thestoryshack.com/writer/story-planning/) - Organize research notes and plan the scenes in each chapter on a corkboard.
 - [Scrivener](https://www.literatureandlatte.com/scrivener/) - Long-form writing app with binder, corkboard, and research folders for source material.
 - [Milanote](https://milanote.com/) - Visual boards for sorting anecdotes, quotes, and chapter ideas.
 - [Notion](https://www.notion.so/) - Flexible workspace for client briefs, interview logs, and chapter trackers.
