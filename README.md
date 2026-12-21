@@ -43,6 +43,7 @@ Recording and transcribing client sessions so their stories and phrasing survive
 - [Whisper](https://github.com/openai/whisper) - Open-source speech recognition model for transcribing interviews locally.
 - [MacWhisper](https://goodsnooze.gumroad.com/l/macwhisper) - Mac app that runs Whisper on-device for private client recordings.
 - [Transcribe Video: To The Text](https://video2text.ttt.so) - iPhone app that transcribes recorded client interviews and video files, splits the text by speaker with segment times, and exports TXT or DOCX.
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ## Outlining and Book Structure
 
