@@ -148,6 +148,7 @@ General-purpose models ghostwriters use for summaries of interview transcripts, 
 - [Awesome Worldbuilding Lore Tools](https://github.com/grades2018/awesome-worldbuilding-lore-tools) - Worldbuilding, lore, and setting continuity.
 - [Awesome Memoir Writing Tools](https://github.com/grades2018/awesome-memoir-writing-tools) - Tools for turning real memories, interviews, and family stories into a memoir.
 - [Awesome Lead Magnet Ebooks](https://github.com/grades2018/awesome-lead-magnet-ebooks) - Drafting, designing, and delivering ebooks that grow an email list.
+- [Awesome Nonfiction Expert Books](https://github.com/grades2018/awesome-nonfiction-expert-books) - Research, citation, confidentiality, and publishing resources for books written with or for subject-matter experts.
 
 ## Contributing
 
