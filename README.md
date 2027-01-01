@@ -117,6 +117,7 @@ Proposals, contracts, milestones, and invoices for book-length projects.
 - [HoneyBook](https://www.honeybook.com/) - Client flow platform with contracts, payment schedules, and scheduling.
 - [Dubsado](https://www.dubsado.com/) - CRM with forms, contracts, and automated client workflows.
 - [Calendly](https://calendly.com/) - Scheduling links for recurring client interview sessions.
+- [Cotton](https://www.heycotton.app/for/copywriters) - Chrome extension for copywriters and ghostwriters that reads a client's site and reviews for their customers' own words, notes interview calls with no bot, and makes the quote and invoice; you press Send.
 - [Docusign](https://www.docusign.com/) - E-signatures for NDAs and ghostwriting agreements.
 
 ## Finding Ghostwriting Work
